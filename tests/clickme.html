@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Click Me</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f0f0f0;
+            text-align: center;
+            padding: 50px;
+        }
+    .button-style {
+        background-color: plum; 
+        border: none;
+        color: white;
+        padding: 15px 32px;
+        text-align: center;
+        text-decoration: none;
+        display: inline-block;
+        font-size: 16px;
+        margin: 4px 2px;
+        cursor: pointer;
+    }
+    .counter-style {
+        font-size: 20px;
+        margin-top: 20px;
+    }
+    </style>
+</head>
+<body>
+    <button id="clickButton" class="button-style" data-action="increment" role="button" >Click Me</button>
+    <div id="counter" class="counter-style" data-counter="number">0</div>
+    <script>
+        let count = 0;
+        const button = document.getElementById('clickButton');
+        const counterDisplay = document.getElementById('counter');
+        button.onclick = function() {
+            count++;
+            counterDisplay.textContent = count;
+        };
+    </script>
+</body>
+</html>
